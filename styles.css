@@ -1,0 +1,54 @@
+html {
+    background-color: #BBBBBB;
+}
+
+body {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.card {
+    background-color: #a4a4a4;
+    padding: 50px 20px;
+    width: 50%;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+ul {
+    list-style-position: inside;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+.resize {
+    margin: 0 auto;
+    width: 55%;
+}
+
+.about {
+    padding: 10px;
+}
+
+.icon-adjust {
+    width: 24px;
+    height: 24px;
+}
+
+footer, .projects{
+    margin-top: 15px;
+}
+
+footer .space {
+    margin-right: 20px;
+    text-decoration: none;
+}
+

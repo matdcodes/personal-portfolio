@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matthew La | Portfolio</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body>
+    <h1>Matthew La</h1>
+    <!-- Navigation -->
+      <nav>
+        <a href="#about">About</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#contact">Contact</a> |
+        <a href="./assets/matthew-la-resume.pdf" target="_blank">Resume</a> 
+      </nav>
+    <!-- About -->
+
+  
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="resize">I am a computer science student at Hunter College and a member
+        of the Daedalus program, with a strong interest in software and full-stack
+        development.
+      </p>
+    </section>
+  
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+        <strong>Programming Languages:</strong>
+          <img src="./assets/python-mark.png" alt="Python" width="20">
+          <span>Python</span>
+          <br><br>
+
+      <strong>Technologies:</strong>
+          <img src="./assets/git-mark.png" alt="Git" width="20">
+          <span>Git,</span>
+          <img src="./assets/vscode.png" alt="Visual Studio Code" width="20">
+          <span>Visual Studio Code</span>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      
+      <!-- Task Manager-->
+      <div class="card">
+        <h3>Task Manager</h3>
+          <p>A CLI-based software for managing tasks using JSON storage.</p>
+          <ul>
+            <li>Create, Update, Delete tasks</li>
+            <li>Sorts tasks by status</li>
+            <li>Saves task data between sessions</li>
+          </ul>
+          <p><strong>Technologies:</strong> Python, JSON, argparse</p>
+          <a href="https://github.com/matdcodes/Task-Manager" target="_blank">
+            <img src="./assets/github-mark.png" alt="Github" width="30">
+          </a>
+      </div>
+      <br>
+
+      <!-- Number Guessing Game -->
+      <div class="card">
+        <h3>Number Guessing Game</h3>
+          <p>A CLI-based game that makes players guess a randomly generated 
+             number with feedback and attempt tracking.
+          </p>
+          <ul>
+            <li>Provides feedback on guesses ("too high" / "too low")</li>
+            <li>Tracks number of attempts based on difficulty</li>
+            <li>Provides congratulatory message when guessed correctly</li>
+          </ul>
+          <p><strong>Technologies:</strong> Python, random</p>
+          <a href="https://github.com/matdcodes/Guess-The-Number" target="_blank">
+            <img src="./assets/github-mark.png" alt="Github" width="30">
+          </a>
+      </div>
+    </section>
+</body>
+
+<footer>
+  <section id="contact">  
+    <h2>Contact</h2>
+    <div class="contact-btn">
+      <a href="mailto:matthewla246@gmail.com" class="space">
+        <img src="./assets/mail.png" alt="Email" width="30" />
+      </a>
+
+      <a href="https://github.com/matdcodes" class="space" target="_blank">
+        <img src="./assets/github-mark.png" alt="Github" width="30" />
+      </a>
+      <a href="https://www.linkedin.com/in/matthew-la-789b9b382/" target="_blank">
+        <img src="./assets/linkedin-logo-black.png" alt="Github" width="30" />
+      </a>
+    </div>
+  </section>
+</footer>
+</html>
